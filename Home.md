@@ -1,7 +1,8 @@
 Welcome to the Group-project wiki!
-//
+
+// 
 /* @author William Mather and Joshua Mather
-//
+// 
 Text adventure game with 2 fights using the DND combat system utilising random values on a scale of 1-20 with fixed bonuses to give advantages during combat.
 
 6 features:
