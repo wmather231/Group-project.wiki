@@ -22,3 +22,16 @@ Text adventure game with 2 fights using the DND combat system utilising random v
 
  -different actions on a players turn, such as melee attack, spells, dodging
 
+Joshua Worked on the main menu
+William created functions for the different dice
+We both worked on the encounters
+                     Project
+Main menu
+![image](https://user-images.githubusercontent.com/114746562/212551090-33fc299a-ac6d-432a-ab0f-064717a785cf.png)
+
+![image](https://user-images.githubusercontent.com/114746562/212551109-1e19322b-5928-47b3-a29b-a080cb39ca5f.png)
+
+
+
+
+
