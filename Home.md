@@ -33,6 +33,11 @@ Main menu
 
 ![image](https://user-images.githubusercontent.com/114746562/212551109-1e19322b-5928-47b3-a29b-a080cb39ca5f.png)
 
+![image](https://user-images.githubusercontent.com/114746562/212664295-37d12852-0fc8-43ff-b52e-f4d35932989e.png)
+
+
+Goblin Encounter
+![image](https://user-images.githubusercontent.com/114746562/212664226-25a0befd-8e7a-44f4-b574-41aea5e1e52c.png)
 
 
 
