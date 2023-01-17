@@ -42,6 +42,11 @@ Goblin Encounter
 Added linkto dice rolling function in Game class
 ![image](https://user-images.githubusercontent.com/114746562/212934729-de7d5b9e-6786-4fe7-a944-58058e361b64.png)
 
+Problems running the program:
+For some reaosn we are unable to run the program Will thinks we can figure it out but I'm not sure. 
+![image](https://user-images.githubusercontent.com/114746562/212942042-a02c5c84-da0f-4ff3-8a42-cb21c7182365.png)
+
+
 
 
 
