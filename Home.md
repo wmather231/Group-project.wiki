@@ -39,6 +39,8 @@ Main menu
 Goblin Encounter
 ![image](https://user-images.githubusercontent.com/114746562/212664226-25a0befd-8e7a-44f4-b574-41aea5e1e52c.png)
 
+Added linkto dice rolling function in Game class
+
 
 
 
