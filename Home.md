@@ -63,3 +63,7 @@ Teehee
 
 after fixing the overflow can no longer avoid this situation
 ![image](https://user-images.githubusercontent.com/114746691/214879943-71c2b32b-5ee6-42fb-bbb8-34f71c593cf6.png)
+
+The maths for the player damage display is wrong:
+![image](https://user-images.githubusercontent.com/114746562/214909072-f8aeb1aa-f32e-458f-9bd4-051ed808ca9d.png)
+
