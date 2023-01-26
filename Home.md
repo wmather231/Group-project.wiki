@@ -52,6 +52,8 @@ Out code starts but ends strraight away instead of continoue with the rest of th
 ![image](https://user-images.githubusercontent.com/114746562/214862048-bae29816-7148-453f-af00-94c4ef3001f4.png)
 
 
+fixed this issue and added the ability to see what you roll:
+![image](https://user-images.githubusercontent.com/114746562/214870819-1b566f8b-7ff2-42a0-bffe-357356576738.png)
 
 
 
