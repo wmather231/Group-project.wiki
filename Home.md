@@ -55,5 +55,9 @@ Out code starts but ends strraight away instead of continoue with the rest of th
 fixed this issue and added the ability to see what you roll:
 ![image](https://user-images.githubusercontent.com/114746562/214870819-1b566f8b-7ff2-42a0-bffe-357356576738.png)
 
+Was able to allow players to build their character
 
+Accidently caused a stack overflow
+![image](https://user-images.githubusercontent.com/114746691/214879089-e6832240-4ff7-4d07-b89c-8d9be5d2b826.png)
+Teehee
 
